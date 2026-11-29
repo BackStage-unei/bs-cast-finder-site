@@ -125,7 +125,7 @@ img { max-width: 100%; display: block; }
 .rank-badge.gold   { --rank-1: var(--gold-1);   --rank-2: var(--gold-2);   --rank-3: var(--gold-3); }
 .rank-badge.silver { --rank-1: var(--silver-1); --rank-2: var(--silver-2); --rank-3: var(--silver-3); }
 .rank-badge.bronze { --rank-1: var(--bronze-1); --rank-2: var(--bronze-2); --rank-3: var(--bronze-3); }
-/* 大会実績の印（ルーキーチャレンジ優勝・Lv.MAX達成・他の大会）。緑の細枠＋双葉（sprout.svg を mask）。
+/* 大会実績の印（ルーキーチャレンジの BP最高得点賞・Lv.MAX達成・他の大会）。緑の細枠＋双葉（sprout.svg を mask）。
    「その中での実績」の控えめな印。出勤スケジュール（bs-shift-calendar）の紹介ポップアップと同じ見た目（2026-10-21） */
 .honor-list { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; }
 .honor-badge {
